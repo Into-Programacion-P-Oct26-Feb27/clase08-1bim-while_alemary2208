@@ -38,3 +38,8 @@ public class Ejemplo061 {
     }
 
 }
+/* 
+Al ingresar -100 hace que el valor de bandera se convierta de "true" a "false" 
+al realizar esto al regresar a la linea 27 "while" al ver el valor -100 sale 
+del ciclo
+*/
